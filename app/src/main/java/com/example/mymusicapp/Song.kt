@@ -14,6 +14,13 @@ class Song (
     var year : Int = 0
     var duration : String = ""
 
+    constructor()
+
+
+
+
+
+
     //initialising the variables /attributes for the song object
       init{
         name= songName
@@ -43,4 +50,10 @@ class Song (
         return true
 
     }
+    //added function to display attributes
+    fun DisplaySongs() : String{
+        return "$name - $artist ($duration)"
+    }
 }
+
+
