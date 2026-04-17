@@ -8,12 +8,14 @@ class Song (
     songYear: Int,
     songDuration: String
     ){
+    //adding variables for song objects attributes
     var name : String = ""
     var artist : String = ""
     var year : Int = 0
     var duration : String = ""
 
-    init{
+    //initialising the variables /attributes for the song object
+      init{
         name= songName
         artist= songArtist
         year= songYear
